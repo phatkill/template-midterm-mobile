@@ -23,10 +23,10 @@ class SecondFragment : Fragment() {
         super.onViewCreated(view, savedInstanceState)
         val viewModel = ViewModelProvider(requireActivity()).get(ShareViewModel::class.java)
         binding.apply{
-            tvDetailId.text = viewModel.Student.Id
-            tvDetailName.text = viewModel.Student.Name
-            tvDetailSex.text = viewModel.Student.Sex
-            tvDetailHobbies.text = viewModel.Student.Hobbies
+            tvDetailId.text = viewModel.Student?.Id
+            tvDetailName.text = viewModel.Student?.Name
+            tvDetailSex.text = viewModel.Student?.Sex
+            tvDetailHobbies.text = viewModel.Student?.Hobbies
         }
     }
 }
